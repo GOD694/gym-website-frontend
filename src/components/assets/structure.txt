@@ -1,0 +1,66 @@
+my_project/
+│
+├── package.json              # Project info + dependencies
+├── README.md                 # Documentation
+├── .gitignore                # Ignore unnecessary files for Git
+├── vite.config.js / webpack.config.js   # Build configuration
+│
+├── public/                   # Publicly accessible files
+│   ├── index.html            # Main HTML file
+│   ├── favicon.ico           # Website icon
+│   └── images/               # Public images (can be accessed directly)
+│       ├── logo.png
+│       └── banner.jpg
+│
+├── src/                      # Main source folder
+│   ├── index.js / main.jsx   # Entry point
+│   ├── App.jsx               # Root component
+│   │
+│   ├── assets/               # Static assets (images, icons, fonts, etc.)
+│   │   ├── images/
+│   │   │   ├── profile.jpg
+│   │   │   └── bg.png
+│   │   ├── icons/
+│   │   │   └── arrow.svg
+│   │   └── fonts/
+│   │       └── Roboto/
+│   │
+│   ├── components/           # Reusable UI components
+│   │   ├── Button/
+│   │   │   ├── Button.jsx
+│   │   │   └── Button.css
+│   │   ├── Navbar/
+│   │   │   ├── Navbar.jsx
+│   │   │   └── Navbar.css
+│   │   └── Footer/
+│   │       ├── Footer.jsx
+│   │       └── Footer.css
+│   │
+│   ├── pages/                # Page-level components (screens)
+│   │   ├── Home/
+│   │   │   ├── Home.jsx
+│   │   │   └── Home.css
+│   │   ├── About/
+│   │   │   ├── About.jsx
+│   │   │   └── About.css
+│   │   └── Contact/
+│   │       ├── Contact.jsx
+│   │       └── Contact.css
+│   │
+│   ├── styles/               # Global CSS or SCSS files
+│   │   ├── variables.css
+│   │   └── global.css
+│   │
+│   ├── utils/                # Helper functions
+│   │   └── formatDate.js
+│   │
+│   ├── hooks/                # Custom React hooks
+│   │   └── useFetch.js
+│   │
+│   └── services/             # API calls or external data services
+│       └── api.js
+│
+└── tests/                    # Test files
+    ├── App.test.js
+    └── components/
+        └── Button.test.js

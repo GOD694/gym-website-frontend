@@ -1,0 +1,56 @@
+@import "tailwindcss";
+*{
+    color:white;
+}
+
+/* import fonts from fonts folder */
+
+@font-face{
+  font-family: "Grcafon";
+  src: url("./components/assets/fonts/Grcafon_Demo.otf") format("opentype");
+}
+@font-face{
+  font-family: "abodeB";
+  src: url("./components/assets/fonts/abode.ttf") format('opentype');
+}
+@font-face{
+  font-family: "abodeL";
+  src: url("./components/assets/fonts/Abode-Light.ttf") format('opentype');
+}
+/* for specic place  */
+.useFont {
+  font-family: 'Grcafon';
+}
+.useAbodeB{
+  font-family: "abodeB";
+}
+.useAbodeL{
+  font-family: "abodeL";
+}
+
+.header-bg {
+  background-image: url('./assets/classes-bg.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+ 
+ @keyframes spin-slow {
+   to { transform: rotate(360deg); }
+ }
+ 
+ .animate-spin-slower {
+   animation: spin-slow 20s linear infinite;
+ }
+
+@keyframes floating {
+ 
+    0% { transform: translate(0, 0); }
+    50% { transform: translate(-8px, 24px); }
+    100% { transform: translate(8px, 24px); }
+  
+  
+}
+.animate-float-svg {
+  animation: floating 20s linear infinite;
+}
